@@ -1,0 +1,11 @@
+Period,Model,Evaluated Hours,RMSE,MAPE
+Ordinary,Daily Naive,336,1989.9,35.21
+Ordinary,Weekly Naive,336,1347.54,34.56
+Ordinary,Daily Holt-Winters,336,1619.88,43.97
+Ordinary,Weekly Holt-Winters,336,1055.24,26.75
+Ordinary,ARIMA Fourier,336,1440.04,78.04
+Holiday,Daily Naive,331,2890.89,86.29
+Holiday,Weekly Naive,331,2883.74,79.35
+Holiday,Daily Holt-Winters,331,1793.78,56.15
+Holiday,Weekly Holt-Winters,331,2718.51,94.0
+Holiday,ARIMA Fourier,331,1614.05,50.25
